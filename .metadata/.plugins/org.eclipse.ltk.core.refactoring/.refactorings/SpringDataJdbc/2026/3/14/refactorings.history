@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete element from project &apos;SpringDataJdbc&apos;&#x0D;&#x0A;- Original project: &apos;SpringDataJdbc&apos;&#x0D;&#x0A;- Original element: &apos;SpringDataJdbc/src/main/java/in.sp.SpringDataJdbc.dao&apos;" description="Delete element" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;in.sp.SpringDataJdbc.dao" elements="1" flags="589830" id="org.eclipse.jdt.ui.delete" resources="0" stamp="1774863697176" subPackages="false" version="1.0"/>
+</session>

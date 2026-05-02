@@ -1,0 +1,8 @@
+INDEX VERSION 1.4+C:\Users\sagar\OneDrive\Attachments\Telusko Java And SpringBoot And Microservices Trained By HyderAbas\SpringBoot\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+2904374059.index
+2277297480.index
+3857756216.index
+1536830038.index
+2349942038.index
+2761921460.index
+2137244163.index

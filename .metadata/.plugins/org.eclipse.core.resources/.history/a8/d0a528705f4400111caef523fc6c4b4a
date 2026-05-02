@@ -1,0 +1,9 @@
+package in.sp.sagar;
+
+public class Shapes {
+public  double comuteSqure(double length) {
+	return  length*length;
+	
+	
+}
+}
