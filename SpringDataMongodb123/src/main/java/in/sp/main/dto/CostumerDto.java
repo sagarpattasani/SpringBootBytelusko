@@ -1,5 +1,11 @@
 package in.sp.main.dto;
-
+/*this layer did not mapping with the database directly it is use if we want specific  data show to user
+means if my class has user name email and password then i cant show password so i create another class which
+is dto class that class has only username  and email and create all getters setters for ot and when i 
+want show the gmail and the username then i copy the onlu username and gmail from my  odel layer
+which is really connect with my data base  in our service we call the dto class and show the data
+ in below see we create CostumerDto layer which Costumer specific  data provide
+*/
 public class CostumerDto {
 private String id;
 	private Integer custNo;

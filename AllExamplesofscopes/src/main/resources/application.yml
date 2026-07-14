@@ -1,0 +1,17 @@
+# Conversion to YAML from Properties formar report
+# Warnings:
+# - The yaml file had comments which are lost in the refactoring!
+spring:
+  application:
+    name: TouristManagement
+  datasource:
+    url: jdbc:mysql://localhost:3306/touristdb
+    username: root
+    password: root123
+  jpa:
+    hibernate:
+      ddl-auto: update
+server:
+  servlet:
+    context-path: /Tourist
+  port: 8484

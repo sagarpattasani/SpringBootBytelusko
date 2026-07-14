@@ -9,7 +9,7 @@ import com.sagar.FirstSpringWebAppp.model.Cource;
 @Controller
 public class GreetingController {
 	@GetMapping("/courceinfo")
-public String  getTheCource(Model model) { //passing key value pair 
+public String  getTheCource(Model model) { //passing key value pair the data
 	
 	
 	model.addAttribute("cid" ,"T1");
@@ -21,7 +21,7 @@ public String  getTheCource(Model model) { //passing key value pair
 }
 	
 	@GetMapping("/courceInfo2")
-	public String getCourceDetails(Model model) {// passing the objects of Cource class 
+	public String getCourceDetails(Model model) {// passing the objects of Cource class data
 		
 		Cource cource= new Cource();
 		cource.setCid(1);

@@ -11,9 +11,9 @@ public class RestApp1Application {
 
 	public static void main(String[] args) {
 		ConfigurableApplicationContext conatiner = SpringApplication.run(RestApp1Application.class, args);
-		Icource cource=conatiner.getBean(Icource.class);
-		cource.getTheCource(555.45);
-		
+//		Icource cource=conatiner.getBean(Icource.class);
+//		cource.getTheCource(555.45);
+//		
 	}
 
 }

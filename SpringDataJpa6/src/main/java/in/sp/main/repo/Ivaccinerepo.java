@@ -10,6 +10,14 @@ import in.sp.main.view.view;
 
 public interface Ivaccinerepo extends JpaRepository<Vaccine, Integer> {
 	
-public <T extends view > List<T> findByCostLessThan(Double cost,Class<T> cls);
+/*
+  we havee dynamically means if 
+	i some time need 2 or may be 5 or may br 3 rows of my data base then we use the dynamic projection
+
+ */
+	
+	//findBy-propetyName-keyWord
+	
+public <T extends view > List<T> findByCostLessThan(Double cost,Class<T> cls);//<T> any type of data
 }
 

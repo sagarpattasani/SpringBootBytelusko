@@ -24,6 +24,7 @@ public class CourceController {
 				.withRel("get all cources");
 		
 				cource.add(link);
+	// Creates a link for the "getAllCourceInfo()" API and sends that link along with the course data.
 				
 				
 				

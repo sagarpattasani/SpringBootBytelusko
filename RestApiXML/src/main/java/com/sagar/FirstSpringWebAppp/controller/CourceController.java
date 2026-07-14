@@ -13,6 +13,13 @@ import com.sagar.FirstSpringWebAppp.model.Cource;
 public class CourceController {
 	
 	@PostMapping(value="/add-cource",consumes= {"application/xml","application/json"} )
+	/*
+	  
+	  consumes={"application/xml","application/json"}
+	 
+	This means: "This endpoint will accept the request body in either XML or JSON format — whichever the client sends."
+	
+	*/
 	public ResponseEntity<String> addCourceInfo(@RequestBody Cource cource  ){
 		
 		

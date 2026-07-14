@@ -32,7 +32,7 @@ public class SpringDataJpa1Application {
 	 vacccines.add(new Vaccine("opjnnk" ,"dfjfn" ,4545.4) );
 	 vacccines.add(new Vaccine("obnymbuu" ,"nfgf" ,4545.4) );
 	 
-	service.registerMultipleVaccineInfo(vacccines).forEach(v->System.out.println(v));
+	service.registerMultipleVaccineInfo(vacccines).forEach(v->System.out.println(v));;
 //	
 //	 
 //	 

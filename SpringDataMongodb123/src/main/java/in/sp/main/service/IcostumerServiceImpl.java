@@ -19,8 +19,10 @@ public class IcostumerServiceImpl implements IcostumerService {
 	@Override
 	public String registerCustomer(CostumerDto dto) {
 		
-		Costumer cx= new Costumer();
+		Costumer cx= new Costumer(); 
 		BeanUtils.copyProperties(dto, cx);
+		// copy the model layer Costumer data into CostumerDto we do by this getters and settrs all the copy
+		// means dt.setId(cx.getId()); but by copyproperties we do all are copy one time and quickly
 		
 		Costumer cxDoc=repo.save(cx);
 		

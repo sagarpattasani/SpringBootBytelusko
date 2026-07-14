@@ -8,18 +8,18 @@ import in.sp.main.entity.Employee;
 import in.sp.main.repo.Employeerepo;
 @Component
 public class DataJPARunner implements CommandLineRunner {
-	@Autowired
-	private Employeerepo repo;
+//	@Autowired
+//	private Employeerepo repo;
 	
 
 	@Override
 	public void run(String... args) throws Exception {
-		
-		
-		
-	System.out.println(repo.getClass().getName());
-	repo.save(new Employee( 1,"kunal" ,"nateri"));
-	
+//		
+//		
+//		
+//	System.out.println(repo.getClass().getName());
+//	repo.save(new Employee( 1,"kunal" ,"nateri"));
+//	
 
 	}
 

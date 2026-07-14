@@ -10,6 +10,7 @@ import com.sagar.FirstSpringWebAppp.model.Customer;
 import com.sagar.FirstSpringWebAppp.repo.IcostumerRepo;
 @Service
 public class costumerService implements IcostumerService {
+	
 	@Autowired
 	private IcostumerRepo repo;
 

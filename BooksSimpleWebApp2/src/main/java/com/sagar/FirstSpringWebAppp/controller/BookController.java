@@ -1,4 +1,4 @@
-package com.sagar.FirstSpringWebAppp.controller;
+fpackage com.sagar.FirstSpringWebAppp.controller;
 
 import java.util.Map;
 

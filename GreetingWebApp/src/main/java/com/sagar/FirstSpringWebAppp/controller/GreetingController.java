@@ -13,8 +13,13 @@ import com.sagar.FirstSpringWebAppp.service.IGreetings;
 import jakarta.servlet.http.HttpServletResponse;
 @Controller
 public class GreetingController {
+	
+	
+	
 	@Autowired
 	private IGreetings greetService;
+	
+	
 	@GetMapping("/greet")
 	 public String generateWish(Model model) {
 		 
@@ -26,7 +31,7 @@ public class GreetingController {
 	 }
 	
 	
-	@GetMapping("/Wish")// we do like spring web mvc like servlet 
+	@GetMapping("/wish")// we do like spring web mvc like servlet
 	 public void generateWish2(HttpServletResponse response ) throws IOException {
 		 
 		 

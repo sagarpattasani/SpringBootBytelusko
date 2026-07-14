@@ -33,9 +33,13 @@
                     <c:url var="UpdateLink" value="/updateForm">
                         <c:param name="cxid" value="${customer.id}" />
                     </c:url>
+                    
+                    
                     <c:url var="DeleteLink" value="/deleteForm">
                         <c:param name="cxid" value="${customer.id}" />
                     </c:url>
+                    
+                    
                     <tr>
                         <td>${customer.firstName}</td>
                         <td>${customer.lastName}</td>

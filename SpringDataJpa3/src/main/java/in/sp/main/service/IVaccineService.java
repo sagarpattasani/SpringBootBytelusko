@@ -9,6 +9,4 @@ public Iterable<Vaccine> fetchDetailsBySorting(boolean status,String... properti
 public List<Vaccine> fettchDetailsByPagination(int pgno, int pgsize,boolean status,String... properties);
 public void fetchBypagination(int pagesize);
 
-
-
 }

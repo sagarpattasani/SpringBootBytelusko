@@ -8,7 +8,7 @@ import org.springframework.web.servlet.ModelAndView;
 @Controller
 public class FirstController {
 	
-     @RequestMapping("welcome")
+     @RequestMapping("welcome")// older approch 
 	public ModelAndView displaySomeResponse() {
 		
 		ModelAndView model = new ModelAndView();

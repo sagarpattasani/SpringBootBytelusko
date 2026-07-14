@@ -12,10 +12,10 @@ import com.sagar.FirstSpringWebAppp.model.Tourist;
 import com.sagar.FirstSpringWebAppp.service.exception.TouristNotFoundException;
 @Service
 
-//@Scope("singleton")//default scope of evry bean egger loading 
-//@Scope("prototype")//lazy loading  // creae a new instance oif bean evry time 
-//@Scope("session")//lazy loading // user muliple request from one data //use http request 
-//@Scope("request")// lazy loading // new per http request//use http request 
+//@Scope("singleton")//default scope of evry bean egger loading  and create one time bean only if objects are called 2 or more than 2 
+//@Scope("prototype")//lazy loading  // create that many  time bean how many times objects are autowired
+//@Scope("session")//lazy loading // create one time bean only if objects are called 2 or more than 2  request called 
+//@Scope("request")// lazy loading // create that many  time bean how many times objects are  http request called 
 public class TouristService implements ITouristService {
 	public  TouristService() {
 		

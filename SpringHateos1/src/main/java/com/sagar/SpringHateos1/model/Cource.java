@@ -3,6 +3,13 @@ import org.springframework.hateoas.RepresentationModel;
 
 
 public class Cource extends RepresentationModel{
+	
+	/*
+RepresentationModel is the base class in Spring HATEOAS that enables a model object to include hypermedia
+links.It provides methods such as add(Link) so related API links can be returned along with the resource data.
+*/
+	
+	
 	private Integer cid;
 	 private String name;
 	 private Double cost;

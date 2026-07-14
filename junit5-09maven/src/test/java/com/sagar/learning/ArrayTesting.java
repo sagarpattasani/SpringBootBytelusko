@@ -9,6 +9,22 @@ import static org.junit.jupiter.api.Assertions.fail;
 import org.junit.jupiter.api.Test;
 
 class ArrayTesting {
+	
+	
+	
+/*here we checking exception
+ The reason is that your test is not checking whether the array is sorted.It is checking whether an 
+ exception is thrown.
+  
+sortingArray() completes normally->
+fail() is executed and The test fails.
+
+If a NullPointerException occurs:->
+
+Control jumps to the catch block,fail() is never executed and The test passes.
+ */
+	
+	
 
 	@Test
 	void testSortingArray_Exception() {

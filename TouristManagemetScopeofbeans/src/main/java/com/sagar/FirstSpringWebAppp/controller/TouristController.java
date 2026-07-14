@@ -27,7 +27,7 @@ public class TouristController {
 		
 		System.out.println("TouristController bean created ");
 	}
-	@Autowired
+	//@Autowired
 	private ITouristService service;
 	
 	@PostMapping("/regTourlist")

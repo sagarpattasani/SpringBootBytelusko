@@ -20,7 +20,8 @@ public class SpringBoot1Application {
 	
 	       Amazon amz = container.getBean(Amazon.class);
 	
-	
+	int count=container.getBeanDefinitionCount();
+	System.out.println("bean is "+count);
 	Boolean status = amz.deliverProduct(4545.5);
 	if(status) {
 		System.out.println("product delivery sucessfully");

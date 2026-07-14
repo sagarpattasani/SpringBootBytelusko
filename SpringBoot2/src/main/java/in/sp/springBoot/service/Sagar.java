@@ -8,6 +8,7 @@ import jakarta.annotation.PreDestroy;
 @Component
 public class Sagar {
 	
+	
 	{
 		System.out.println("java  intialize block");
 	}
@@ -19,12 +20,18 @@ public class Sagar {
 	public Sagar() {
 		System.out.println("sgar constructor");
 	}
+	
+	
 	@PreDestroy
-	public void init() {
+	public void init() {// after object creation it will be automatically execute 
 		System.out.println("init block");
 	}
+	
+	
 	 @PostConstruct
-	public void init2() {
+	public void init2() {  // after object destroyed  it will be automatically execute 
 		System.out.println("init2  block");
 	}
+
+
 }

@@ -11,6 +11,8 @@ public class main {
 		
 		Alien alien = new Alien(1,"sagar","bbsr");
 		System.out.println("java objects "+alien);//java objects Alien [id=1, name=sagar, city=bbsr]
+		
+		
 		ObjectMapper mapper= new ObjectMapper();
 		String json = mapper.writeValueAsString(alien);
 		System.out.println("json data" +json);//json data{"id":1,"name":"sagar","city":"bbsr"}

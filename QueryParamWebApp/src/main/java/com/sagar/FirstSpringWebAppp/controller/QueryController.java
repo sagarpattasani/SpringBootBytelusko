@@ -35,7 +35,7 @@ public class QueryController {
 	 these three are same it is not for only the queryparam anywhere we use when we getmapping
 	
 	*/
-	@GetMapping({"/getInfo1","/sagar","/alok"})
+	@GetMapping({"/getInfo5","/sagar","/alok"})
 	
 	public String Multiplewayview(@RequestParam ("name") String n,Map<String, Object> model) {
 		

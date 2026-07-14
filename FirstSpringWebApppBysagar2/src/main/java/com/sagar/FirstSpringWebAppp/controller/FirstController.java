@@ -14,32 +14,39 @@ import org.springframework.web.servlet.ModelAndView;
 @RequestMapping("/telusko")
 public class FirstController {
 	
-//old way getmapping now use @GetMapping
+	/*
+	
+   @RequestMapping(value="/welcome", method=RequestMethod.GET)
+   // old way use get value but now use @GetMapping expect method=RequestMethod.GET 
+	public ModelAndView displaySomeResponse() {
+		
+		ModelAndView model = new ModelAndView();
+		model.addObject("message","hello welcome to our first app");
+		model.setViewName("home");
+	
+		return model;
+	}
+	
+	*/
+
 	
 	
 	
-//   @RequestMapping(value="/welcome", method=RequestMethod.GET)
-//	public ModelAndView displaySomeResponse() {
-//		
-//		ModelAndView model = new ModelAndView();
-//		model.addObject("message","hello welcome to our first app");
-//		model.setViewName("home");
-//	
-//		return model;
-//	}
+	/*
 	
+new version use the getmapping
+   @GetMapping("/welcome")
+   public ModelAndView displaySomeResponse() {
+    // old way use get value but now use @GetMapping expect method=RequestMethod.GET 
+		
+		ModelAndView model = new ModelAndView();
+		model.addObject("message","Hello enjoy the apps ");
+		model.setViewName("home");
 	
-//new version use the getmapping
-//   @GetMapping("/welcome")
-//   public ModelAndView displaySomeResponse() {
-//		
-//		ModelAndView model = new ModelAndView();
-//		model.addObject("message","Hello enjoy the apps ");
-//		model.setViewName("home");
-//	
-//		return model;
-//	}
-//   
+		return model;
+	}
+ 
+	*/
    
    @GetMapping("/welcome")
 

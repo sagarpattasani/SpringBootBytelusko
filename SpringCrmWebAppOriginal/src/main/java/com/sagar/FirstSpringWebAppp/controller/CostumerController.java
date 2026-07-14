@@ -15,16 +15,24 @@ import com.sagar.FirstSpringWebAppp.service.IcostumerService;
 
 @Controller
 public class CostumerController {
+	
 	@Autowired
 	private IcostumerService service;
+	
+	
 	@GetMapping("/cxiInfo")
 	public String getAllCxData(Model model) {
-		 List<Customer> cxList = service.getcostumerInfo();
+		
+		 List<Customer> cxList =service.getcostumerInfo();
+		 
 		 model.addAttribute("customers" ,cxList);
+		 
 		 cxList.forEach(s-> System.out.println(s));
 		
 		return "costumerinfo";
 	}
+	
+	
 	
 	@GetMapping("/showForm")
 
@@ -44,6 +52,7 @@ public class CostumerController {
 		
 		
 	}
+	
 	@GetMapping("/updateForm")
 	public String updateCx(@RequestParam("cxid") Integer id,Model model) {
 		Customer cx= service.fetchCxById(id);

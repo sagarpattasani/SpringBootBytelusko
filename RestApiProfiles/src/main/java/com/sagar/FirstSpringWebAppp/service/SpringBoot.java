@@ -4,7 +4,7 @@ import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Service;
 
 @Service
-@Profile({"sb","boot"})
+@Profile({"sb","boot"})// we can give more or one name of profile 
 public class SpringBoot implements Icource{
 	public SpringBoot() {
 		

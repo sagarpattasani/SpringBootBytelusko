@@ -10,7 +10,7 @@ public class DateTimeConfig {
     @Bean
      public LocalTime generateTime() {
 		
-		return LocalTime.now();
+	return LocalTime.now();
 		
 	}
 
