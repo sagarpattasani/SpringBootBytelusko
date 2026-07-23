@@ -25,7 +25,8 @@ public class BatchConfig {
 	@Autowired
 	private ICostumerRepo repo;
 	@Autowired
-	private JobRepository jobRepo
+	private JobRepository jobRepo;
+	
 	//Spring Batch stores job information like,Job started,Job completed,Job failed,Step execution,Restart informationjobRepo;
 	
 	@Autowired

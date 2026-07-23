@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Management System</title>
+<style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; background: #f4f4f4; }
+    h1 { color: #333; text-align: center; }
+    .form-box { background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    input { padding: 8px; margin: 5px; width: 200px; border: 1px solid #ccc; border-radius: 4px; }
+    button { padding: 8px 16px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; margin: 5px; }
+    button:hover { background: #0056b3; }
+    .delete-btn { background: #dc3545; }
+    .delete-btn:hover { background: #a71d2a; }
+    table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; }
+    th, td { padding: 10px; border-bottom: 1px solid #ddd; text-align: left; }
+    th { background: #007bff; color: white; }
+    #loginBox { background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+
+<h1>Student Management System</h1>
+
+<div id="loginBox" class="form-box">
+    <h3>Login</h3>
+    <input type="text" id="username" placeholder="Username" value="admin">
+    <input type="password" id="password" placeholder="Password" value="admin123">
+    <button onclick="login()">Login</button>
+    <p id="loginStatus"></p>
+</div>
+
+<div id="mainContent" style="display:none;">
+    <div class="form-box">
+        <h3>Add Student</h3>
+        <input type="text" id="name" placeholder="Name">
+        <input type="text" id="course" placeholder="Course">
+        <input type="number" id="age" placeholder="Age">
+        <button onclick="addStudent()">Add Student</button>
+    </div>
+
+    <div class="form-box">
+        <h3>All Students</h3>
+        <button onclick="loadStudents()">Refresh List</button>
+        <table id="studentTable">
+            <thead>
+                <tr><th>ID</th><th>Name</th><th>Course</th><th>Age</th><th>Action</th></tr>
+            </thead>
+            <tbody id="studentBody"></tbody>
+        </table>
+    </div>
+</div>
+
+<script>
+    let authHeader = "";
+
+    function login() {
+        const user = document.getElementById("username").value;
+        const pass = document.getElementById("password").value;
+        authHeader = "Basic " + btoa(user + ":" + pass);
+
+        fetch("/api/students", { headers: { "Authorization": authHeader } })
+            .then(res => {
+                if (res.ok) {
+                    document.getElementById("loginBox").style.display = "none";
+                    document.getElementById("mainContent").style.display = "block";
+                    loadStudents();
+                } else {
+                    document.getElementById("loginStatus").innerText = "Login failed. Check credentials.";
+                }
+            })
+            .catch(err => {
+                document.getElementById("loginStatus").innerText = "Error connecting to server.";
+            });
+    }
+
+    function loadStudents() {
+        fetch("/api/students", { headers: { "Authorization": authHeader } })
+            .then(res => res.json())
+            .then(data => {
+                const tbody = document.getElementById("studentBody");
+                tbody.innerHTML = "";
+                data.forEach(s => {
+                    tbody.innerHTML += `<tr>
+                        <td>${s.id}</td>
+                        <td>${s.name}</td>
+                        <td>${s.course}</td>
+                        <td>${s.age}</td>
+                        <td><button class="delete-btn" onclick="deleteStudent(${s.id})">Delete</button></td>
+                    </tr>`;
+                });
+            });
+    }
+
+    function addStudent() {
+        const name = document.getElementById("name").value;
+        const course = document.getElementById("course").value;
+        const age = document.getElementById("age").value;
+
+        fetch("/api/students", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+                "Authorization": authHeader
+            },
+            body: JSON.stringify({ name: name, course: course, age: parseInt(age) })
+        })
+        .then(res => res.json())
+        .then(data => {
+            document.getElementById("name").value = "";
+            document.getElementById("course").value = "";
+            document.getElementById("age").value = "";
+            loadStudents();
+        });
+    }
+
+    function deleteStudent(id) {
+        fetch("/api/students/" + id, {
+            method: "DELETE",
+            headers: { "Authorization": authHeader }
+        })
+        .then(() => loadStudents());
+    }
+</script>
+
+</body>
+</html>
